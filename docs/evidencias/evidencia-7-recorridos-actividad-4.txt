@@ -41,3 +41,24 @@ Pausa de 65000 ms antes de la vista móvil…
 ✔ Extra. Dirección inexistente muestra la página 404
 ✔ Sin errores en la consola
 14/14 comprobaciones correctas
+
+--- Publicación en Vercel (https://seoaneayelenmodulo4.vercel.app/), 12/12/2026 ---
+Respuestas HTTP directas: / 200 · /criptomonedas/bitcoin 200 · /criptomonedas/solana?moneda=ars 200 · /no-existe 200 (index.html por la regla de vercel.json; React Router muestra la página 404)
+Pausa de 65000 ms antes de la vista móvil…
+
+=== Recorridos — Publicación en Vercel — https://seoaneayelenmodulo4.vercel.app
+✔ 0. La aplicación carga — Pulso Abierto · Consulta de criptomonedas
+✔ 5. La validación muestra los errores y no consulta — ⚠ Error: Escribí al menos 2 caracteres o dejá el campo vacío para ver todas. | ⚠ Error: Elegí una de las monedas disponibles.
+✔ 1. Consulta de precios con resultados correctos — Mostrando 3 de 3 criptomonedas. · Bitcoin (BTC), Ethereum (ETH), Solana (SOL)
+✔ 3a. Marcar Solana como favorita en el listado — ★ Favoritos guardados: 1
+✔ 2a. Acceso al detalle desde el listado — Cotización en Dólar estadounidense (USD).
+✔ 3b. El detalle conserva la selección de favorito
+✔ 2b. Regreso al listado con la misma búsqueda — Mostrando 3 de 3 criptomonedas.
+✔ 4a. Tras recargar el listado, el favorito sigue disponible — ★ Favoritos guardados: 1
+✔ 4b. Una ruta de detalle se abre o recarga directamente — /criptomonedas/solana · Cotización en Dólar estadounidense (USD).
+✔ 4c. Desmarcar y recargar: el cambio también se conserva — ★ Favoritos guardados: 0
+✔ 6a. Vista móvil (390 px) sin desplazamiento horizontal — Mostrando 1 de 3 criptomonedas.
+✔ 6b. Detalle en vista móvil — Cotización en Peso argentino (ARS).
+✔ Extra. Dirección inexistente muestra la página 404
+✔ Sin errores en la consola
+14/14 comprobaciones correctas

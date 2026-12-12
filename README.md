@@ -5,8 +5,8 @@ API pública de CoinGecko. Permite buscar y filtrar por moneda de cotización (d
 argentino), ver el detalle de cada criptomoneda y marcar favoritas, que se conservan al cambiar de
 vista y al recargar la página.
 
-- **Aplicación publicada:** PENDIENTE_URL_VERCEL
-- **Repositorio:** PENDIENTE_URL_GITHUB
+- **Aplicación publicada:** https://seoaneayelenmodulo4.vercel.app/
+- **Repositorio:** https://github.com/ayelents/programacionweb-puntoabierto
 
 ## Funcionalidades
 - Formulario controlado con validación (Zod) y mensajes junto a cada campo.
@@ -34,8 +34,8 @@ Node.js 20.19 o superior (probado con Node 24) y npm.
 
 ## Instalación
 ```bash
-git clone PENDIENTE_URL_GITHUB
-cd pulso-abierto
+git clone https://github.com/ayelents/programacionweb-puntoabierto.git
+cd programacionweb-puntoabierto
 npm install
 ```
 
@@ -131,5 +131,5 @@ consultar es solo la clave. No se modificó el comportamiento visible.
 | Revisión estática | `npm run lint`: sin errores ni advertencias |
 | Build generado | `npm run build`: compilación de tipos y empaquetado correctos en `dist/` |
 | Preview comprobado | `npm run preview` (http://localhost:4173): carga, consulta, navegación al detalle y regreso, recarga de una ruta de detalle, favoritos persistentes, validación, vista móvil, sin errores bloqueantes en consola |
-| Despliegue realizado | PENDIENTE_VERIFICACION_VERCEL |
+| Despliegue realizado | Vercel, desde la rama `main` de GitHub (Vite, `npm run build`, salida `dist`, sin variables de entorno). En https://seoaneayelenmodulo4.vercel.app/ se comprobó: la aplicación carga, la API responde, listado → detalle → regreso, una ruta de detalle se abre y se recarga directamente, favoritos que persisten tras recargar, validación del formulario, vista móvil (390 px) y escritorio, página 404 y consola sin errores (14 de 14 comprobaciones). No hubo problemas exclusivos de la publicación. |
 | Fecha de verificación | 12/12/2026 |
