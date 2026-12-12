@@ -1,0 +1,280 @@
+/* Estilos base conservados de la Actividad 1 y ampliados para React. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  color: #222;
+  background: #fff;
+  line-height: 1.4;
+}
+
+header, main, footer {
+  max-width: 800px;
+  margin: 0 auto 24px;
+}
+
+header, section, footer {
+  padding: 16px;
+  border: 1px solid #ccc;
+}
+
+section {
+  margin-bottom: 16px;
+}
+
+/* Formulario */
+form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1 1 220px;
+}
+
+.campo-casilla {
+  flex-direction: row;
+  align-items: center;
+  flex-basis: 100%;
+}
+
+label {
+  font-weight: bold;
+}
+
+.campo-casilla label {
+  font-weight: normal;
+}
+
+input[type="text"], select {
+  padding: 8px;
+  font: inherit;
+  border: 1px solid #666;
+  border-radius: 4px;
+  background: #fff;
+}
+
+input[aria-invalid="true"], select[aria-invalid="true"] {
+  border: 2px solid #b42318;
+}
+
+.ayuda {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.mensaje-error {
+  margin: 0;
+  font-weight: bold;
+  color: #b42318;
+}
+
+button {
+  padding: 10px 16px;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+input[type="checkbox"] {
+  width: 1.25rem;
+  height: 1.25rem;
+  margin: 0;
+}
+
+/* Foco visible para la navegación con teclado */
+button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible {
+  outline: 3px solid #155eef;
+  outline-offset: 3px;
+}
+
+/* Títulos y main reciben foco por programa (cambio de ruta, salto):
+   se resalta sin contorno de control, pero sigue siendo visible. */
+h2[tabindex="-1"]:focus-visible, main:focus-visible {
+  outline: 2px dashed #155eef;
+  outline-offset: 4px;
+}
+
+h2[tabindex="-1"]:focus:not(:focus-visible), main:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* Enlace para saltar al contenido: visible solo al recibir foco */
+.saltar-contenido {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  padding: 8px 12px;
+  background: #155eef;
+  color: #fff;
+  font-weight: bold;
+  z-index: 10;
+}
+
+.saltar-contenido:focus {
+  top: 8px;
+}
+
+/* Estados de la operación */
+.estado {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.estado-error p {
+  font-weight: bold;
+  color: #b42318;
+}
+
+.resumen-favoritas {
+  margin: 0 0 12px;
+  font-size: 0.9rem;
+}
+
+/* Resultados */
+.lista-resultados {
+  display: grid;
+  /* Columnas automáticas: 3 en escritorio, 2 en anchos medios, 1 en celular. */
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tarjeta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  height: 100%;
+  padding: 12px;
+  border: 1px solid #999;
+  overflow-wrap: anywhere;
+}
+
+.tarjeta h3, .tarjeta p {
+  margin: 0;
+}
+
+.tarjeta button {
+  margin-top: auto;
+}
+
+.tarjeta-favorita {
+  border: 3px solid #155eef;
+  background: #f0f5ff;
+}
+
+.etiqueta-favorita {
+  font-weight: bold;
+  color: #155eef;
+}
+
+.simbolo {
+  font-weight: normal;
+  color: #555;
+}
+
+.precio {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.variacion-sube {
+  color: #067647;
+}
+
+.variacion-baja {
+  color: #b42318;
+}
+
+/* Encabezado */
+.enlace-titulo {
+  color: inherit;
+  text-decoration: none;
+}
+
+.enlace-titulo:hover {
+  text-decoration: underline;
+}
+
+/* Favoritos */
+.contador-favoritos {
+  margin: 8px 0 0;
+  font-weight: bold;
+}
+
+.favorito-detalle {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.favorito-detalle p {
+  margin: 0;
+}
+
+/* Página de detalle */
+.detalle-datos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 16px 0 0;
+}
+
+.detalle-datos div {
+  padding: 12px;
+  border: 1px solid #999;
+  overflow-wrap: anywhere;
+}
+
+.detalle-datos dt {
+  font-weight: bold;
+}
+
+.detalle-datos dd {
+  margin: 4px 0 0;
+}
+
+.visualmente-oculto {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  .detalle-datos {
+    grid-template-columns: 1fr;
+  }
+
+  form button[type="submit"] {
+    width: 100%;
+  }
+}

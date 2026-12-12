@@ -1,0 +1,11 @@
+# Análisis de estado (consigna 1)
+
+| Dato | Dónde se utiliza | Ubicación elegida | Justificación |
+|---|---|---|---|
+| Término de búsqueda o filtro | `FormularioConsulta` (mientras se escribe) y `ConsultaPage` (para filtrar la colección) | **Estado local** del formulario mientras se edita; el criterio aplicado se guarda en la **URL** (`?q=`) y la página lo comparte con sus componentes hijos por propiedades (**estado compartido entre componentes próximos**) | Solo lo usa la vista de consulta. La URL permite recuperarlo al volver del detalle, al recargar o al compartir el enlace. No necesita ser global. |
+| Favoritos | Listado (`TarjetaCripto`, `BotonFavorito`, `ConsultaPage`), detalle (`DetallePage`) y encabezado (`App`) | **Estado global** (store de Zustand, persistido en `localStorage`) | Lo usan vistas distintas que no tienen un componente padre cercano en común y debe conservarse después de recargar. |
+| Apertura o expansión de un elemento | No existe en la aplicación | Si se incorporara (por ejemplo, mostrar más datos en una tarjeta), sería **estado local** de `TarjetaCripto` | Afecta a un solo elemento y no interesa a otras vistas ni debe persistirse. |
+| Datos recuperados desde la API | `ConsultaPage` (listado) y `DetallePage` (una moneda) | **Estado local** de los hooks `useCotizaciones` y `useCotizacion`; además, el servicio guarda las respuestas durante 60 segundos | Cada vista pide los datos que necesita y los reconstruye desde la URL. Pasarlos al store global agregaría complejidad sin beneficio. |
+| Estado de carga y error | `ConsultaPage`, `EstadoConsulta` y `DetallePage` | **Estado local** del hook; se pasa a `EstadoConsulta` por propiedades. El estado "cargando" se deduce comparando la última respuesta con la solicitud actual | Es propio de cada consulta y no debe conservarse al recargar. |
+| Cantidad de resultados visibles | `EstadoConsulta` («Mostrando N de M») | **Dato derivado**: `visibles.length` | Se calcula a partir de los datos originales y del criterio de búsqueda. Guardarlo aparte podría desincronizarse. |
+| Cantidad de favoritos | Encabezado («Favoritos guardados: N») y «Favoritas en esta vista» | **Dato derivado** con selectores: `favoritos.length` | Se obtiene de la colección existente; no se almacena como otro estado. |

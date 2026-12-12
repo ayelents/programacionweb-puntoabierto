@@ -1,0 +1,43 @@
+Actividad 4 — consigna 1 y 4: recorridos automatizados en Chrome (CDP)
+Fecha: 11-12/12/2026
+
+--- Desarrollo, antes de la mejora de mantenibilidad ---
+
+=== Recorridos — Desarrollo (npm run dev) — http://localhost:5181
+✔ 0. La aplicación carga — Pulso Abierto · Consulta de criptomonedas
+✔ 5. La validación muestra los errores y no consulta — ⚠ Error: Escribí al menos 2 caracteres o dejá el campo vacío para ver todas. | ⚠ Error: Elegí una de las monedas disponibles.
+✔ 1. Consulta de precios con resultados correctos — Mostrando 3 de 3 criptomonedas. · Bitcoin (BTC), Ethereum (ETH), Solana (SOL)
+✔ 3a. Marcar Solana como favorita en el listado — ★ Favoritos guardados: 1
+✔ 2a. Acceso al detalle desde el listado — Cotización en Dólar estadounidense (USD).
+✔ 3b. El detalle conserva la selección de favorito
+✔ 2b. Regreso al listado con la misma búsqueda — Mostrando 3 de 3 criptomonedas.
+✔ 4a. Tras recargar el listado, el favorito sigue disponible — ★ Favoritos guardados: 1
+✔ 4b. Una ruta de detalle se abre o recarga directamente — /criptomonedas/solana · Cotización en Dólar estadounidense (USD).
+✔ 4c. Desmarcar y recargar: el cambio también se conserva — ★ Favoritos guardados: 0
+✔ 6a. Vista móvil (390 px) sin desplazamiento horizontal — Mostrando 1 de 3 criptomonedas.
+✔ 6b. Detalle en vista móvil — ⚠ No se pudo obtener la respuesta del servicio. Puede ser un problema de conexión o que el servicio limitó las consultas por unos minutos. Esperá un momento y volvé a intentar.
+✔ Extra. Dirección inexistente muestra la página 404
+✘ Sin errores en la consola — [javascript] Access to fetch at 'https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=ars&include_24hr_change=true&include_market_cap=true&include_24hr_vol=true' from origin 'http://localhost:5181' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. | [network] Failed to load resource: net::ERR_FAILED
+13/14 comprobaciones correctas
+
+Nota: el único ✘ corresponde al límite de consultas de CoinGecko (429 sin encabezados CORS) tras ~8 pedidos en menos de un minuto; la app mostró el mensaje de error previsto.
+
+--- Vista previa de producción, después de la mejora (con pausa de 65 s antes de la vista móvil) ---
+Pausa de 65000 ms antes de la vista móvil…
+
+=== Recorridos — Vista previa (npm run preview) — http://localhost:4173
+✔ 0. La aplicación carga — Pulso Abierto · Consulta de criptomonedas
+✔ 5. La validación muestra los errores y no consulta — ⚠ Error: Escribí al menos 2 caracteres o dejá el campo vacío para ver todas. | ⚠ Error: Elegí una de las monedas disponibles.
+✔ 1. Consulta de precios con resultados correctos — Mostrando 3 de 3 criptomonedas. · Bitcoin (BTC), Ethereum (ETH), Solana (SOL)
+✔ 3a. Marcar Solana como favorita en el listado — ★ Favoritos guardados: 1
+✔ 2a. Acceso al detalle desde el listado — Cotización en Dólar estadounidense (USD).
+✔ 3b. El detalle conserva la selección de favorito
+✔ 2b. Regreso al listado con la misma búsqueda — Mostrando 3 de 3 criptomonedas.
+✔ 4a. Tras recargar el listado, el favorito sigue disponible — ★ Favoritos guardados: 1
+✔ 4b. Una ruta de detalle se abre o recarga directamente — /criptomonedas/solana · Cotización en Dólar estadounidense (USD).
+✔ 4c. Desmarcar y recargar: el cambio también se conserva — ★ Favoritos guardados: 0
+✔ 6a. Vista móvil (390 px) sin desplazamiento horizontal — Mostrando 1 de 3 criptomonedas.
+✔ 6b. Detalle en vista móvil — Cotización en Peso argentino (ARS).
+✔ Extra. Dirección inexistente muestra la página 404
+✔ Sin errores en la consola
+14/14 comprobaciones correctas

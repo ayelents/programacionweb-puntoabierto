@@ -1,0 +1,10 @@
+
+=== PRUEBA DE HIPÓTESIS (rama de reproducción, SIN StrictMode) — http://localhost:5181/?moneda=usd
+Consola del navegador:
+  + 1573 ms  console.info: [useCotizaciones] Efecto iniciado usd|false|false|0
+  + 1574 ms  console.info: [servicio] Pedido a la API https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Cethereum%2Csolana&vs_currencies=usd&include_24hr_change=true&include_market_cap=true&include_24hr_vol=true
+  + 1596 ms  console.info: [servicio] Respuesta HTTP 200 https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Cethereum%2Csolana&vs_currencies=usd&include_24hr_change=true&include_market_cap=true&include_24hr_vol=true
+Red (pedidos a api.coingecko.com):
+  + 1575 ms  GET /api/v3/simple/price?ids=bitcoin%2Cethereum%2Csolana&vs_currencies=usd&include_24hr_change=true&include_market_cap=true&include_24hr_vol=true
+  + 1596 ms  ← HTTP 200
+Pedidos a la API: 1 | Estado en pantalla: Mostrando 3 de 3 criptomonedas.

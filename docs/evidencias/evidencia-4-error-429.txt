@@ -1,0 +1,47 @@
+
+=== ERROR DE CONSULTA (límite de pedidos superado) — http://localhost:5181/?moneda=eur
+Consola del navegador:
+  + 1711 ms  console.info: [useCotizaciones] Efecto iniciado eur|false|false|0
+  + 1712 ms  console.info: [servicio] Pedido a la API https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Cethereum%2Csolana&vs_currencies=eur&include_24hr_change=true&include_market_cap=true&include_24hr_vol=true
+  + 1716 ms  console.info: [useCotizaciones] Limpieza del efecto eur|false|false|0
+  + 1719 ms  console.info: [useCotizaciones] Efecto iniciado eur|false|false|0
+  + 1719 ms  console.info: [servicio] Se reutiliza el pedido guardado en memoria https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Cethereum%2Csolana&vs_currencies=eur&include_24hr_change=true&include_market_cap=true&include_24hr_vol=true
+  + 1746 ms  [javascript/error] Access to fetch at 'https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Cethereum%2Csolana&vs_currencies=eur&include_24hr_change=true&include_market_cap=true&include_24hr_vol=true' from origin 'http://localhost:5181' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
+  + 1748 ms  [network/error] Failed to load resource: net::ERR_FAILED
+  + 1757 ms  console.info: [servicio] El pedido falló y se quita de la memoria TypeError: Failed to fetch
+    at pedirApi (http://localhost:5181/src/services/coingecko.ts?t=1797039589554:46:26)
+    at solicitar (http://localhost:5181/src/services/coingecko.ts?t=1797039589554:69:18)
+    at obtenerCotizaciones (http://localhost:5181/src/services/coingecko.ts?t=1797039589554:115:22)
+    at http://localhost:5181/src/hooks/useCotizaciones.ts?t=1797039589554:24:3
+    at Object.react_stack_bottom_frame (http://localhost:5181/node_modules/.vite/deps/react-dom_client.js?v=8672b858:14169:13)
+    at runWithFiberInDEV (http://localhost:5181/node_modules/.vite/deps/react-dom_client.js?v=8672b858:942:66)
+    at commitHookEffectListMount (http://localhost:5181/node_modules/.vite/deps/react-dom_client.js?v=8672b858:6895:153)
+    at commitHookPassiveMountEffects (http://localhost:5181/node_modules/.vite/deps/react-dom_client.js?v=8672b858:6930:55)
+    at commitPassiveMountOnFiber (http://localhost:5181/node_modules/.vite/deps/react-dom_client.js?v=8672b858:8307:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5181/node_modules/.vite/deps/react-dom_client.js?v=8672b858:8294:313)
+  + 1758 ms  console.info: [useCotizaciones] Error en la consulta TypeError: Failed to fetch
+    at pedirApi (http://localhost:5181/src/services/coingecko.ts?t=1797039589554:46:26)
+    at solicitar (http://localhost:5181/src/services/coingecko.ts?t=1797039589554:69:18)
+    at obtenerCotizaciones (http://localhost:5181/src/services/coingecko.ts?t=1797039589554:115:22)
+    at http://localhost:5181/src/hooks/useCotizaciones.ts?t=1797039589554:24:3
+    at Object.react_stack_bottom_frame (http://localhost:5181/node_modules/.vite/deps/react-dom_client.js?v=8672b858:14169:13)
+    at runWithFiberInDEV (http://localhost:5181/node_modules/.vite/deps/react-dom_client.js?v=8672b858:942:66)
+    at commitHookEffectListMount (http://localhost:5181/node_modules/.vite/deps/react-dom_client.js?v=8672b858:6895:153)
+    at commitHookPassiveMountEffects (http://localhost:5181/node_modules/.vite/deps/react-dom_client.js?v=8672b858:6930:55)
+    at commitPassiveMountOnFiber (http://localhost:5181/node_modules/.vite/deps/react-dom_client.js?v=8672b858:8307:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5181/node_modules/.vite/deps/react-dom_client.js?v=8672b858:8294:313)
+  + 1758 ms  console.info: [useCotizaciones] Error en la consulta TypeError: Failed to fetch
+    at pedirApi (http://localhost:5181/src/services/coingecko.ts?t=1797039589554:46:26)
+    at solicitar (http://localhost:5181/src/services/coingecko.ts?t=1797039589554:69:18)
+    at obtenerCotizaciones (http://localhost:5181/src/services/coingecko.ts?t=1797039589554:115:22)
+    at http://localhost:5181/src/hooks/useCotizaciones.ts?t=1797039589554:24:3
+    at Object.react_stack_bottom_frame (http://localhost:5181/node_modules/.vite/deps/react-dom_client.js?v=8672b858:14169:13)
+    at runWithFiberInDEV (http://localhost:5181/node_modules/.vite/deps/react-dom_client.js?v=8672b858:942:66)
+    at commitHookEffectListMount (http://localhost:5181/node_modules/.vite/deps/react-dom_client.js?v=8672b858:6895:153)
+    at commitHookPassiveMountEffects (http://localhost:5181/node_modules/.vite/deps/react-dom_client.js?v=8672b858:6930:55)
+    at commitPassiveMountOnFiber (http://localhost:5181/node_modules/.vite/deps/react-dom_client.js?v=8672b858:8307:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5181/node_modules/.vite/deps/react-dom_client.js?v=8672b858:8294:313)
+Red (pedidos a api.coingecko.com):
+  + 1715 ms  GET /api/v3/simple/price?ids=bitcoin%2Cethereum%2Csolana&vs_currencies=eur&include_24hr_change=true&include_market_cap=true&include_24hr_vol=true
+  + 1748 ms  ✘ falló: net::ERR_FAILED (CORS: MissingAllowOriginHeader)
+Pedidos a la API: 1 | Estado en pantalla: ⚠ Ocurrió un error al consultar. Revisá tu conexión e intentá nuevamente.

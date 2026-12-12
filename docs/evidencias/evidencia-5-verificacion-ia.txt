@@ -1,0 +1,13 @@
+1) Con la API limitada, la pantalla muestra:
+   ⚠ No se pudo obtener la respuesta del servicio. Puede ser un problema de conexión o que el servicio limitó las consultas por unos minutos. Esperá un momento y volvé a intentar.
+   Botón "Volver a intentar": true
+2) Esperando 65 s a que venza el límite (Retry-After)...
+3) Después de "Volver a intentar":
+   Mostrando 3 de 3 criptomonedas.
+   Tarjetas: 3
+
+Consola y red:
+   +577 ms [javascript/error] Access to fetch at 'https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Cethereum%2Csolana&vs_currencies=usd&include_24hr_change=true&include_market_cap=
+   +578 ms [red] falló: net::ERR_FAILED (CORS MissingAllowOriginHeader)
+   +579 ms [network/error] Failed to load resource: net::ERR_FAILED
+   +70427 ms [red] HTTP 200

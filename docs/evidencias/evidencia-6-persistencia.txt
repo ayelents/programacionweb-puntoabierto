@@ -1,0 +1,15 @@
+✔ Listado con tres criptomonedas
+✔ Marcar favorito en el listado (aria-pressed)
+✔ Contador del encabezado — ★ Favoritos guardados: 1
+✔ Favoritas en esta vista
+  localStorage: {"state":{"favoritos":["ethereum"]},"version":0}
+✔ El detalle muestra Ethereum como favorito
+✔ Etiqueta "Favorita" en el detalle
+✔ Después de recargar sigue siendo favorito — ★ Favoritos guardados: 1
+✔ Desmarcar en el detalle
+  localStorage: {"state":{"favoritos":[]},"version":0}
+✔ El listado refleja el cambio — ★ Favoritos guardados: 0
+✔ Después de recargar sigue desmarcado — ★ Favoritos guardados: 0
+✔ Solo se persiste la lista de favoritos — {"state":{"favoritos":[]},"version":0}
+✔ Datos inválidos guardados se descartan al recuperar — ★ Favoritos guardados: 1
+✔ Sin errores en la consola

@@ -1,0 +1,17 @@
+
+=== ANTES de la corrección (rama de reproducción, modo desarrollo con StrictMode) — http://localhost:5181/?moneda=usd
+Consola del navegador:
+  + 1647 ms  console.info: [useCotizaciones] Efecto iniciado usd|false|false|0
+  + 1649 ms  console.info: [servicio] Pedido a la API https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Cethereum%2Csolana&vs_currencies=usd&include_24hr_change=true&include_market_cap=true&include_24hr_vol=true
+  + 1650 ms  console.info: [useCotizaciones] Limpieza del efecto usd|false|false|0
+  + 1651 ms  console.info: [useCotizaciones] Efecto iniciado usd|false|false|0
+  + 1652 ms  console.info: [servicio] Pedido a la API https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Cethereum%2Csolana&vs_currencies=usd&include_24hr_change=true&include_market_cap=true&include_24hr_vol=true
+  + 2267 ms  console.info: [servicio] Respuesta HTTP 200 https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Cethereum%2Csolana&vs_currencies=usd&include_24hr_change=true&include_market_cap=true&include_24hr_vol=true
+  + 2268 ms  console.info: [servicio] Respuesta HTTP 200 https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Cethereum%2Csolana&vs_currencies=usd&include_24hr_change=true&include_market_cap=true&include_24hr_vol=true
+  + 2272 ms  console.info: [useCotizaciones] Respuesta descartada (solicitud anterior) usd|false|false|0
+Red (pedidos a api.coingecko.com):
+  + 1650 ms  GET /api/v3/simple/price?ids=bitcoin%2Cethereum%2Csolana&vs_currencies=usd&include_24hr_change=true&include_market_cap=true&include_24hr_vol=true
+  + 1653 ms  GET /api/v3/simple/price?ids=bitcoin%2Cethereum%2Csolana&vs_currencies=usd&include_24hr_change=true&include_market_cap=true&include_24hr_vol=true
+  + 2266 ms  ← HTTP 200
+  + 2268 ms  ← HTTP 200
+Pedidos a la API: 2 | Estado en pantalla: Mostrando 3 de 3 criptomonedas.
